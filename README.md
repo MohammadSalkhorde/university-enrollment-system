@@ -1,208 +1,47 @@
-# 🎓 University Enrollment System
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
-![Django](https://img.shields.io/badge/Django-5%2F6-success?logo=django)
-![DRF](https://img.shields.io/badge/DRF-REST-red)
-![Security](https://img.shields.io/badge/Security-JWT-orange)
-![License](https://img.shields.io/badge/License-Academic-lightgrey)
+<img src="./banner.svg" alt="University Enrollment" width="100%">
 
-<p align="center">
-  <img src="assets/demo.png" alt="University Enrollment System Demo" width="900">
-</p>
+![Python](https://img.shields.io/badge/Python-1e293b?style=for-the-badge) ![Django](https://img.shields.io/badge/Django-1e293b?style=for-the-badge) ![DRF](https://img.shields.io/badge/DRF-1e293b?style=for-the-badge) ![JWT](https://img.shields.io/badge/JWT-1e293b?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-1e293b?style=for-the-badge)
 
-The **University Enrollment System** is a **secure, role-based web platform** designed to manage the complete university course registration workflow.  
-The project is built with a strong emphasis on **Clean Architecture**, **SOLID principles**, and **robust validation logic**.
+</div>
 
-It serves as an excellent **academic project**, **portfolio showcase**, and a solid base for real-world university systems.
+## Overview
 
----
+Course registration for administrators, professors and students, with the academic rules enforced on the server.
 
-## 📌 Project Overview
+## Features
 
-This system provides a comprehensive solution for managing course enrollment in a university environment.
+- Three roles with separate panels and permissions
+- Time-conflict, prerequisite, capacity, duplicate and credit-limit checks
+- Course and prerequisite management
+- Weekly schedule view and course drop
+- Professor class lists
 
-It supports three main roles:
+## Screenshots
 
-- 👨‍💼 **Administrator**
-- 🎓 **Student**
-- 👨‍🏫 **Professor**
+<img src="./assets/demo.png" alt="University Enrollment screenshot" width="100%">
 
-Each role has clearly defined permissions and responsibilities, enforced through **Role-Based Access Control (RBAC)**.
-
----
-
-## 🧠 Technology Stack
-
-### Backend
-- Python 3.10+
-- Django 5.x / 6.x
-- Django REST Framework (DRF)
-- JWT Authentication (`djangorestframework-simplejwt`)
-
-### Database
-- SQLite (development & academic use)
-
-### Frontend
-- HTML5
-- CSS3 (RTL support)
-- FontAwesome 6
-
-### Architecture
-- Modular App-Based Architecture
-- Clean Code & SOLID Principles
-- Role-Based Access Control (RBAC)
-
----
-
-## ✨ Features
-
-### 👨‍💼 Administrator Panel
-
-- **Course Management (CRUD)**
-  - Create, update, and delete courses
-- **Prerequisite Management**
-  - Define prerequisite relationships between courses
-- **Academic Rules**
-  - Configure minimum & maximum semester credit limits
-
----
-
-### 🎓 Student Panel
-
-- **Smart Course Search**
-  - Search by course title or professor name
-- **Advanced Enrollment Validation**
-  - Automatic checks for:
-    - Time conflicts
-    - Prerequisites
-    - Course capacity
-    - Duplicate enrollment
-    - Credit limits
-- **Weekly Schedule View**
-  - Visual 5-day timetable
-- **Course Management**
-  - Drop courses during the active semester
-
----
-
-### 👨‍🏫 Professor Panel
-
-- **Assigned Courses Dashboard**
-- **Student List Management**
-  - View enrolled students sorted by last name
-- **Professor Permissions**
-  - Remove students from courses
-
----
-
-## 🚀 Installation & Execution
-
-### 1️⃣ Navigate to project directory
+## Quick start
 
 ```bash
-cd university_project
-```
-
----
-
-### 2️⃣ Install dependencies
-
-```bash
-pip install django djangorestframework djangorestframework-simplejwt django-filter
-```
-
----
-
-### 3️⃣ Apply migrations
-
-```bash
-python manage.py makemigrations
+git clone https://github.com/MohammadSalkhorde/university-enrollment-system.git
+cd university-enrollment-system
+python -m venv .venv
+source .venv/bin/activate    # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
 python manage.py migrate
-```
-
----
-
-### 4️⃣ Create admin user
-
-```bash
 python manage.py createsuperuser
-```
-
----
-
-### 5️⃣ Run development server
-
-```bash
 python manage.py runserver
-```
-
-Access the application at:
-
-```
-http://127.0.0.1:8000/
+python manage.py test apps.students   # enrollment rules
 ```
 
 ---
 
-## 🧪 Running Tests
+<div align="center">
 
-To validate enrollment logic:
+Built by [**Mohammad Salkhorde**](https://github.com/MohammadSalkhorde), Python Backend Developer
 
-```bash
-python manage.py test apps.students
-```
+[LinkedIn](https://www.linkedin.com/in/mohammad-salkhorde/) | [Email](mailto:m.salkhorde444@gmail.com)
 
----
-
-## 📂 Project Structure
-
-```plaintext
-university_project/
-│
-├── apps/
-│   ├── accounts/      # Authentication & user roles
-│   ├── courses/       # Course & prerequisite management
-│   ├── students/      # Enrollment logic & schedules
-│   └── professors/    # Professor dashboards
-│
-├── static/            # CSS, icons, fonts
-├── templates/         # HTML templates (RTL supported)
-└── manage.py
-```
-
----
-
-## 🔐 Security Features
-
-- JWT-based authentication
-- Role-based authorization
-- Secure API endpoints
-- Server-side validation for all enrollment rules
-
----
-
-## 📝 Notes
-
-- SQLite is used for simplicity and academic purposes
-- Easily extendable to PostgreSQL or MySQL
-- Designed for educational and demonstration use
-
----
-
-## 📄 License
-
-This project is intended for **educational and academic purposes**.
-
----
-
-## 👤 Author
-
-**Mohammad Salkhorde** 👋  
-Python / Django Backend Developer  
-
-Academic & Portfolio Project — focused on **Clean Architecture**, **SOLID principles**, and **secure role-based systems**.
-
-- **GitHub:** https://github.com/MohammadSalkhorde  
-- **LinkedIn:** https://www.linkedin.com/in/mohammad-salkhorde-a13767385  
-- **Portfolio:** https://mohammad-salkhorde.ir  
-- **Email:** m.salkhorde444@gmail.com
+</div>
